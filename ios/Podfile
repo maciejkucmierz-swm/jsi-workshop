@@ -31,5 +31,14 @@ target 'JSIWorkshops' do
       :mac_catalyst_enabled => false,
       # :ccache_enabled => true
     )
+
+    # fmt 11.0.2 (pinned by RN 0.78) fails its consteval format-string checks
+    # under Apple clang 21 / Xcode 26. C++17 disables that code path.
+    installer.pods_project.targets.each do |target|
+      next unless target.name == 'fmt'
+      target.build_configurations.each do |config|
+        config.build_settings['CLANG_CXX_LANGUAGE_STANDARD'] = 'c++17'
+      end
+    end
   end
 end

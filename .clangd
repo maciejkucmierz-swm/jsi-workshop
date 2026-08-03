@@ -1,0 +1,22 @@
+# clangd has no build system to learn from here (the real flags live in the Xcode
+# project), so the include paths for JSI/TurboModule/codegen headers are listed
+# explicitly. Paths must be absolute: clangd resolves relative ones against the
+# directory of the file being edited, not the project root.
+CompileFlags:
+  Add:
+    - -std=c++20
+    - -I/Users/maciejkucmierz/Projects/2025-jsi-workshops/shared
+    - -I/Users/maciejkucmierz/Projects/2025-jsi-workshops/ios/build/generated/ios
+    - -I/Users/maciejkucmierz/Projects/2025-jsi-workshops/ios/Pods/Headers/Public
+    - -I/Users/maciejkucmierz/Projects/2025-jsi-workshops/ios/Pods/Headers/Public/RCT-Folly
+    - -I/Users/maciejkucmierz/Projects/2025-jsi-workshops/ios/Pods/Headers/Public/DoubleConversion
+    - -I/Users/maciejkucmierz/Projects/2025-jsi-workshops/ios/Pods/Headers/Public/fmt
+    - -I/Users/maciejkucmierz/Projects/2025-jsi-workshops/ios/Pods/boost
+    - -I/Users/maciejkucmierz/Projects/2025-jsi-workshops/node_modules/react-native/ReactCommon
+    - -I/Users/maciejkucmierz/Projects/2025-jsi-workshops/node_modules/react-native/ReactCommon/jsi
+    - -I/Users/maciejkucmierz/Projects/2025-jsi-workshops/node_modules/react-native/ReactCommon/callinvoker
+    - -I/Users/maciejkucmierz/Projects/2025-jsi-workshops/node_modules/react-native/ReactCommon/react/nativemodule/core
+    - -DFOLLY_NO_CONFIG
+    - -DFOLLY_MOBILE=1
+    - -DFOLLY_USE_LIBCPP=1
+    - -DFOLLY_CFG_NO_COROUTINES=1

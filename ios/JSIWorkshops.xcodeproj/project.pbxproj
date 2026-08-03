@@ -14,6 +14,8 @@
 		C66CAA76A2E95FB517707994 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
 		F4DAFFDB2D76108500429159 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = F4DAFFDA2D76107F00429159 /* main.m */; };
 		F4DAFFE32D76ED8B00429159 /* NativeJSIWorkshopsModule.cpp in Sources */ = {isa = PBXBuildFile; fileRef = F4DAFFE12D76ED8B00429159 /* NativeJSIWorkshopsModule.cpp */; };
+		F4DAFFE82D76ED8B00429159 /* QuickBase64JSI.cpp in Sources */ = {isa = PBXBuildFile; fileRef = F4DAFFE52D76ED8B00429159 /* QuickBase64JSI.cpp */; };
+		F4DAFFE92D76ED8B00429159 /* Base64.cpp in Sources */ = {isa = PBXBuildFile; fileRef = F4DAFFE72D76ED8B00429159 /* Base64.cpp */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -31,6 +33,10 @@
 		F4DAFFDA2D76107F00429159 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
 		F4DAFFE02D76ED8B00429159 /* NativeJSIWorkshopsModule.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NativeJSIWorkshopsModule.h; sourceTree = "<group>"; };
 		F4DAFFE12D76ED8B00429159 /* NativeJSIWorkshopsModule.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = NativeJSIWorkshopsModule.cpp; sourceTree = "<group>"; };
+		F4DAFFE42D76ED8B00429159 /* QuickBase64JSI.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuickBase64JSI.h; sourceTree = "<group>"; };
+		F4DAFFE52D76ED8B00429159 /* QuickBase64JSI.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = QuickBase64JSI.cpp; sourceTree = "<group>"; };
+		F4DAFFE62D76ED8B00429159 /* Base64.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Base64.h; sourceTree = "<group>"; };
+		F4DAFFE72D76ED8B00429159 /* Base64.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Base64.cpp; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -112,6 +118,10 @@
 			children = (
 				F4DAFFE02D76ED8B00429159 /* NativeJSIWorkshopsModule.h */,
 				F4DAFFE12D76ED8B00429159 /* NativeJSIWorkshopsModule.cpp */,
+				F4DAFFE42D76ED8B00429159 /* QuickBase64JSI.h */,
+				F4DAFFE52D76ED8B00429159 /* QuickBase64JSI.cpp */,
+				F4DAFFE62D76ED8B00429159 /* Base64.h */,
+				F4DAFFE72D76ED8B00429159 /* Base64.cpp */,
 			);
 			name = shared;
 			path = ../shared;
@@ -267,6 +277,8 @@
 			files = (
 				F4DAFFDB2D76108500429159 /* main.m in Sources */,
 				F4DAFFE32D76ED8B00429159 /* NativeJSIWorkshopsModule.cpp in Sources */,
+				F4DAFFE82D76ED8B00429159 /* QuickBase64JSI.cpp in Sources */,
+				F4DAFFE92D76ED8B00429159 /* Base64.cpp in Sources */,
 				761780ED2CA45674006654EE /* AppDelegate.mm in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

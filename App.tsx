@@ -21,39 +21,111 @@ declare global {
   var runJsFunction: () => void;
   var getDateObject: () => { day: number, month: number, year: number, now: number, hello: string };
   var getInfinityObject: () => Record<string, any>;
+  var task15Native: (obj: object) => void;
+  var QuickBase64: {
+    btoa: (input: string) => string;
+    atob: (input: string) => string;
+  };
 }
 
 export default function App() {
 
-  const task1 = () => {};
+  const task1 = () => {
+    console.log(answerToTheUltimateQuestionOfLifeTheUniverseAndEverything);
+  };
 
-  const task2 = () => {};
+  const task2 = () => {
+    console.log(isWednesday);
+  };
 
-  const task3 = () => {};
+  const task3 = () => {
+    console.log(workshopsName);
+  };
 
-  const task4 = () => {};
+  const task4 = () => {
+    console.log(myAwesomeArray);
+  };
 
-  const task5 = () => {};
+  const task5 = () => {
+    console.log(giveMeFive, giveMeFive());
+  };
 
-  const task6 = () => {};
+  const task6 = () => {
+    console.log(sumMeThis(4, 5));
+  };
 
-  const task7 = () => {};
+  const task7 = () => {
+    console.log(divideMeThis(10, 5));
+    try {
+      console.log(divideMeThis(10, 0));
+    } catch (e) {
+      console.error(e);
+    }
+  };
 
-  const task8 = () => {};
+  const task8 = () => {
+    console.log(reverseMeThis('JSI workshops'));
+  };
 
-  const task9 = () => {};
+  const task9 = () => {
+    console.log(sumMeThisObject({firstNum: 4, lastNum: 5}));
+  };
 
-  const task10 = () => {};
+  const task10 = () => {
+    console.log(sumMeThisArray([1, 2, 3, 4, 5]));
+  };
 
-  const task11 = () => {};
+  const task11 = () => {
+    const result = nativeMap(
+      [1, 2, 3, 4, 5],
+      (x: number) => x * x
+    );
+    console.log(result);
+  };
 
-  const task12 = () => {};
+  const task12 = () => {
+    runJsFunction();
+  };
 
-  const task13 = () => {};
+  const task13 = () => {
+    const date = getDateObject();
+    console.log(date);
+    console.log(date.day, date.month, date.year);
+    console.log(date.now);
+    console.log(date.hello);
+    console.log('------------------');
+    date.day = 5;
+    date.month = 12;
+    date.year = 2025;
+    console.log(date.day, date.month, date.year);
+    console.log('------------------');
+  };
 
-  const task14 = () => {};
+  const task14 = () => {
+    const infinityObject = getInfinityObject();
+    console.log(infinityObject.a);
+    console.log(infinityObject.wgwrw);
+    console.log(infinityObject.jboqo345vj);
+    infinityObject.x = 0;
+    infinityObject.x = 0;
+    console.log(infinityObject.ojbob);
+  };
 
-  const task15 = () => {};
+  const simpleObject: { debugCounter?: number } = {};
+  const task15 = () => {
+    console.log(simpleObject);
+    NativeJSIWorkshopsModule.task15(simpleObject);
+    console.log(simpleObject.debugCounter);
+    NativeJSIWorkshopsModule.task15(simpleObject);
+    console.log(simpleObject.debugCounter);
+    NativeJSIWorkshopsModule.task15(simpleObject);
+  };
+
+  const taskBase64 = () => {
+    const encoded = QuickBase64.btoa('JSI Workshops');
+    const decoded = QuickBase64.atob(encoded);
+    console.log({encoded, decoded});
+  };
 
   return (
     <View style={styles.container}>
@@ -72,6 +144,7 @@ export default function App() {
       <Button title="task13" onPress={task13} />
       <Button title="task14" onPress={task14} />
       <Button title="task15" onPress={task15} />
+      <Button title="base64" onPress={taskBase64} />
     </View>
   );
 }

@@ -1,6 +1,7 @@
 #pragma once
 
 #include <JSIWorkshopsJSI.h>
+#include "QuickBase64JSI.h"
 
 #include <memory>
 #include <string>
